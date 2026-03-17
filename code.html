@@ -1,0 +1,62 @@
+<style>
+    /* 1. TRANSFORMAR RADIO BUTTONS EM CARDS */
+.elementor-field-subgroup {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Duas colunas iguais */
+    gap: 10px !important;
+}
+
+.elementor-field-option {
+    display: block !important;
+    position: relative !important;
+}
+
+/* Esconde a bolinha original do rádio */
+.elementor-field-option input[type="radio"] {
+    display: none !important;
+}
+
+/* Estilo do Card (Texto) */
+.elementor-field-option label {
+    display: block !important;
+    padding: 15px 20px !important;
+    background: rgba(255, 255, 255, 0.05) !important; /* Fundo sutil */
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 8px !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    font-weight: 500 !important;
+    text-align: left !important;
+}
+
+/* Efeito de Hover (Passar o mouse) */
+.elementor-field-option label:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: #00C851 !important;
+}
+
+/* ESTADO SELECIONADO: O card fica Rosa e com borda forte */
+.elementor-field-option input[type="radio"]:checked + label {
+    background-color: #00C851 !important; /* Sua cor preferida */
+    border-color: #00C851 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 15px rgba(247, 119, 119, 0.3) !important;
+    transform: translateY(-2px) !important; /* Leve pulinho */
+}
+
+/* Adiciona um Checkzinho discreto no card selecionado */
+.elementor-field-option input[type="radio"]:checked + label::after {
+    content: "✓";
+    float: right;
+    font-weight: bold;
+}
+
+/* DIMINUIR FONTE APENAS DOS CARDS DE PORTE */
+.elementor-field-group-field_5a5b177 .elementor-field-option label {
+    font-size: 14px !important; /* Estava provavelmente em 16px ou 18px */
+    padding: 12px 15px !important; /* Ajuste leve no respiro interno para acompanhar a fonte */
+    font-weight: 400 !important; /* Deixa a letra um pouco mais fina e elegante */
+}
+    
+</style>
